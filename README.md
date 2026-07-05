@@ -132,3 +132,14 @@ http://localhost:8080/h2-console
 ### Currently Parked Vehicles After Checkout
 
 <img src="docs/currently_parked_vehicle2.png" width="700">
+
+### Full Parking Lot
+
+<img src="docs/parking_lot_full_h2.png" width="700">
+<img src="docs/parking_lot_full.png" width="700">
+
+### Vehicle can park only one at a time
+<img src="docs/available_spaces_before.png" width="700">
+<img src="docs/available_spaces_api.png" width="700">
+<img src="docs/available_spaces_after.png" width="700">
+<img src="docs/vehicle_park_restriction.png" width="700">
