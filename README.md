@@ -52,7 +52,7 @@ The project is organized by feature. Each package contains the classes related t
 Clone the repository:
 
 ```bash id="bvh13z"
-git clone <repository-url>
+git clone https://github.com/Enchongg/smart-park
 cd smartpark
 ```
 
