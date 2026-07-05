@@ -1,0 +1,169 @@
+{
+  "info": {
+    "_postman_id": "1dcea956-60e5-4774-b3b0-41b4a91bb057",
+    "name": "SmartPark",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53710070"
+  },
+  "item": [
+    {
+      "name": "register parking lot",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"location\": \"University of Santo Tomas, Manila City\",\r\n    \"capacity\": 400\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/parking-lot",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "parking-lot"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register vehicle",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"licensePlate\": \"NOP 356\",\r\n    \"type\": \"car\",\r\n    \"ownerName\": \"Crese Nunez\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/vehicle",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "vehicle"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "park vehicle",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"licensePlate\": \"NCF 234\",\r\n    \"parkingLotId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/park/checkin",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "park",
+            "checkin"
+          ],
+          "query": [
+            {
+              "key": "licensePlate",
+              "value": "NCC 923",
+              "disabled": true
+            },
+            {
+              "key": "lotId",
+              "value": "2",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "check out vehicle",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"licensePlate\": \"NCF 234\",\r\n    \"parkingLotId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/park/checkout",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "park",
+            "checkout"
+          ],
+          "query": [
+            {
+              "key": "licensePlate",
+              "value": "NCC 923",
+              "disabled": true
+            },
+            {
+              "key": "lotId",
+              "value": "2",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "inquire parking lot",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/park/parking-lot?parkingLotId=1",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "park",
+            "parking-lot"
+          ],
+          "query": [
+            {
+              "key": "parkingLotId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
